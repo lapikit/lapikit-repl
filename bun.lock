@@ -33,8 +33,7 @@
         "vitest": "^4.0.15",
       },
       "peerDependencies": {
-        "@sveltejs/kit": "^2.0.0",
-        "lapikit": "^0.8.4",
+        "lapikit": "^0.8.4 || ^0.9.0",
         "svelte": "^5.0.0",
       },
     },
